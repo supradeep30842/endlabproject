@@ -1,0 +1,17 @@
+﻿# Node
+node_modules/
+npm-debug.log*
+dist/
+build/
+.vscode/
+.env
+.DS_Store
+
+# Logs
+logs
+*.log
+
+# OS
+Thumbs.db
+desktop.ini
+
